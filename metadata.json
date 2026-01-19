@@ -1,0 +1,7 @@
+{
+  "name": "FOOT DZ - WordPress Style Sports Portal",
+  "description": "A high-end Algerian football news portal featuring real-time AI assistance for the latest match updates and player news.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
